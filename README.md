@@ -26,6 +26,4 @@ Raw BACI datasets are large and are excluded from version control by default.
 
 Use this repository URL in the manuscript:
 
-`https://github.com/your-username/BACI_HS92_V202601`
-
-Replace `your-username` with your GitHub username after creating the remote repository.
+`https://github.com/gemre/BACI_HS92_V202601`
