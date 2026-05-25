@@ -1,5 +1,7 @@
 # Large raw data
 BACI_datasets/
+Analysis_1/
+Testing_Networks-main/
 Analysis_1/BACI_2024_with_descriptions.csv
 *.zip
 *.7z
