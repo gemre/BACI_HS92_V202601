@@ -1,0 +1,45 @@
+# Large raw data
+BACI_datasets/
+Analysis_1/BACI_2024_with_descriptions.csv
+*.zip
+*.7z
+*.rar
+
+# Generated outputs and figures
+Graphics/
+trade_network_pipeline/outputs/
+Analysis_1/yearly_trade_clustering_null_results.csv
+Analysis_1/yearly_trade_product_subnetwork_null_results.csv
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# LaTeX build artifacts
+overleaf_upload/*.aux
+overleaf_upload/*.bbl
+overleaf_upload/*.bcf
+overleaf_upload/*.blg
+overleaf_upload/*.fdb_latexmk
+overleaf_upload/*.fls
+overleaf_upload/*.log
+overleaf_upload/*.out
+overleaf_upload/*.run.xml
+overleaf_upload/*.spl
+overleaf_upload/*.synctex.gz
+overleaf_upload/*.toc
+overleaf_upload/*.lof
+overleaf_upload/*.lot
+overleaf_upload/*.pdf

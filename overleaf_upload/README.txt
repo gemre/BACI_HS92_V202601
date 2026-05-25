@@ -1,0 +1,1 @@
+Upload all files in this folder to Overleaf.\nSet main document to main.tex if Overleaf does not auto-detect it.\n

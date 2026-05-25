@@ -1,0 +1,21 @@
+\begin{table}
+\caption{Dynamic FE logit model comparisons (odds ratios; stars as in source output)}
+\label{tab:intext_dynamic_models}
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llll}
+\toprule
+var & M1 OR [CI] & M2 OR [CI] & M3 OR \\
+\midrule
+link\_t-1 & 10.014 [9.670, 10.370]*** & 5.894 [5.748, 6.043]*** & 2.528*** \\
+link\_t-2 & NaN & 4.617 [4.494, 4.743]*** & NaN \\
+cn\_t-1 & 0.993 [0.992, 0.994]*** & 0.986 [0.985, 0.987]*** & 0.991*** \\
+cn\_t-2 & NaN & 1.011 [1.010, 1.012]*** & NaN \\
+deg\_i,t-1 & 1.031 [1.030, 1.031]*** & 1.036 [1.035, 1.037]*** & NaN \\
+deg\_i,t-2 & NaN & 0.988 [0.988, 0.989]*** & NaN \\
+deg\_j,t-1 & 1.031 [1.030, 1.032]*** & 1.036 [1.035, 1.037]*** & NaN \\
+deg\_j,t-2 & NaN & 0.989 [0.988, 0.989]*** & NaN \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,370 @@
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{setspace}
+
+\journal{Journal of International Economics}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Spillover Effects or Homophily? Evidence from Global Trade Network Formation, 1995--2024}
+
+\author[inst1]{Your Name}
+\address[inst1]{University of Amsterdam, Economics and Business, Amsterdam, The Netherlands}
+
+\begin{abstract}
+This paper studies whether bilateral trade links exhibit spillover effects in network formation, using BACI HS92 data for 1995--2024. Spillovers are tested as excess transitivity beyond degree-preserving null expectations and dynamic common-neighbor effects in dyadic panel models. The empirical design combines three layers: configuration-model simulation, staged homophily-constrained null models, and dynamic logit specifications with lagged topology and lagged trade intensity. Relative to degree-preserving nulls, observed clustering is consistently large and significant. However, transitivity gaps largely disappear once homophily constraints are imposed (continent, income group, subregion, and institutional blocks). Dynamic results show strong persistence of links but weak or negative short-run common-neighbor effects, while lagged bilateral trade intensity substantially improves fit and absorbs much of binary persistence. The findings suggest that observed clustering in world trade is driven primarily by assortative structure and relationship depth rather than strong autonomous topology-driven spillovers.
+\end{abstract}
+
+\begin{keyword}
+International trade networks \sep Network formation \sep Spillovers \sep Homophily \sep Null models \sep Dynamic link formation
+\end{keyword}
+
+\begin{keyword}[class=JEL]
+F14 \sep C55 \sep C23 \sep D85
+\end{keyword}
+
+\end{frontmatter}
+
+\section{Introduction}
+Understanding whether trade links propagate through network spillovers is central for both positive and normative international economics. If links close through neighborhood effects, then trade-policy shocks may diffuse through indirect partner channels. If instead clustering is mostly compositional, then observed network density should be interpreted through sorting mechanisms rather than contagion-like externalities.
+
+The empirical challenge is identification. High transitivity can arise from degree heterogeneity, homophily, or genuine externalities in link formation. Following the network-formation econometrics literature \citep{graham2017degree,depaula2020formation}, this paper uses progressively restrictive null benchmarks and dynamic specifications to separate these channels.
+
+Using BACI HS92 bilateral trade data \citep{gaulier2010baci} for 1995--2024, four main results emerge. First, observed transitivity and triangle counts are far above degree-preserving null means in every year. Second, these gaps collapse under staged homophily-constrained nulls. Third, dynamic dyadic models indicate strong lagged-link persistence but weak or negative immediate common-neighbor effects. Fourth, lagged bilateral intensity yields major fit gains and absorbs much of apparent binary persistence.
+
+These findings imply that a large share of measured ``spillover'' in aggregate trade topology reflects assortative structure and dyadic relationship depth rather than strong autonomous network closure.
+
+\section{Related Literature}
+This paper relates to four literatures that are often treated separately: (i) network-formation theory and identification, (ii) empirical trade-network topology, (iii) homophily, institutions, and relationship persistence in trade, and (iv) policy work on propagation and resilience.
+
+The first strand concerns network-formation foundations and identification. Canonical treatments of strategic network formation and transfers \citep{bloch2007formation,jackson2008social} and structural econometric approaches \citep{miyauchi2016pairwise,depaula2020formation} emphasize that observed link dependence can reflect equilibrium structure and heterogeneity rather than externalities alone. Dynamic discussions of homophily and transitivity \citep{graham2016homophily}, degree-based formation \citep{graham2017degree}, and simulation-based externality testing \citep{graham2019externalities} provide direct methodological motivation for the layered inference strategy adopted here. Related evidence from diffusion and social-network applications \citep{jackson2012social,banerjee2019gossips,beaman2021network,konig2019rd} further underscores that local dependence and assortative structure must be separated before drawing mechanism claims.
+
+The second strand studies international trade as a networked system rather than a set of independent dyads. Early weighted and dynamic characterizations of the world trade web \citep{fagiolo2008topological,fagiolo2009world,fagiolo2010international} and gravity-network integration \citep{duenas2013gravity} show persistent non-random topology. Structural theory links these patterns to aggregate trade outcomes \citep{chaney2014network}, while distance-varying assortativity and clustering evidence \citep{abbate2018distance} highlights the importance of heterogeneity across relational scales.
+
+The third strand highlights homophily, institutions, and relationship pathways in bilateral trade formation. The homophily benchmark \citep{mcpherson2001homophily} complements network-versus-market arguments \citep{rauch1999networks}. Historical and institutional determinants of bilateral trade \citep{eichengreen1998history,linders2005institutional}, sequential market-entry dynamics \citep{albornoz2012sequential,boitier2017hierarchy}, social connectedness channels \citep{bailey2021connectedness}, and colonial spillovers \citep{berthou2017colonial} collectively imply that observed clustering may be largely compositional rather than purely topological.
+
+The fourth strand is policy-oriented and focuses on propagation, agreements, and resilience. Network-based assessments of localized shocks \citep{korniyenko2017fragility}, recent evidence on concentration and resilience \citep{oecd2024risks,ahn2025supply}, and third-country effects of trade agreements \citep{lee2023third,larch2024rta} all rely on assumptions about dependence in link formation and persistence.
+
+Data provenance and comparability in this literature are anchored by BACI documentation and updates \citep{gaulier2010baci,cepii_nd_baci}. Against this backdrop, the present paper integrates simulation-based null inference, staged homophily-constrained rewiring, dynamic dyadic formation models, and weighted/directed robustness checks in one empirical design. This combined approach enables a clearer decomposition of degree effects, compositional sorting, and residual candidate spillovers under common data definitions over 1995--2024.
+
+\section{Data and Empirical Design}
+The empirical analysis uses BACI HS92 bilateral trade flows for 1995--2024, aggregated to the country-pair-year level. The network is constructed on a common country universe each year and then converted into both binary and weighted representations so that extensive-margin and intensity-margin mechanisms can be studied jointly. In the binary representation, a link is present when annual bilateral trade is strictly positive; in the weighted representation, the same edge carries bilateral trade value as intensity.
+
+The scale of the data is large enough that small misspecifications can translate into economically large differences in inferred network mechanisms. For that reason, the design combines yearly network summaries, pair-enriched simulation outputs, and a long dyadic panel for dynamic estimation. Table~\ref{tab:data_coverage} reports core coverage facts used throughout the paper.
+
+\input{latex/intext_table_data_coverage.tex}
+
+Two descriptive implications from Table~\ref{tab:data_coverage} motivate the empirical strategy. First, the network is persistently dense and highly clustered, so benchmark choice is crucial for interpreting excess closure. Second, the dyadic panel exhibits strong persistence (high lagged-link share), which means static topology alone may overstate genuine contemporaneous spillovers if persistence is not modeled explicitly.
+
+To make the full strategy transparent before moving to estimates, Table~\ref{tab:empirical_layers} summarizes each empirical layer, its sample/simulation scope, and its identification role.
+
+\input{latex/intext_table_empirical_layers.tex}
+
+The identification logic is sequential. The baseline null model asks whether degree heterogeneity alone can account for observed clustering. The homophily progression then conditions on increasingly rich similarity constraints to isolate the compositional component of clustering. Dynamic formation models add temporal dependence and degree controls to test whether common-neighbor effects remain after persistence is accounted for. Pair-level enrichment then identifies where residual surprise concentrates, while sectoral heterogeneity is treated as an explicit extension of that pair-level layer. Finally, weighted/directed modules test whether conclusions survive beyond undirected binary metrics.
+
+\subsection{Null-model inference}
+Let $A_{ij,t}\in\{0,1\}$ denote the binary trade link between countries $i$ and $j$ in year $t$. For each year, two closure statistics are tracked:
+\begin{equation}
+Tri_t=\sum_{i<j<k} A_{ij,t}A_{jk,t}A_{ik,t}, \qquad
+T_t = \frac{3\,Tri_t}{\#\{\text{connected triples at }t\}}.
+\end{equation}
+Here $Tri_t$ measures absolute triangle closure and $T_t$ measures normalized closure intensity. Using both avoids confounding a pure scale effect (more links overall) with a true increase in local closure intensity.
+
+For each year, $M$ degree-preserving rewired graphs are generated. For statistic $S\in\{T,Tri\}$, let $S^{(m)}_{null,t}$ be the value in simulation $m$. Inference uses:
+\begin{equation}
+\begin{aligned}
+\Delta S_t &= S_{obs,t}-\bar S_{null,t}, \\
+z_{S,t} &= \frac{S_{obs,t}-\bar S_{null,t}}{sd(S_{null,t})}, \\
+p^{+}_{S,t} &= \frac{1+\sum_{m=1}^{M}\mathbf{1}\{S^{(m)}_{null,t}\ge S_{obs,t}\}}{M+1}.
+\end{aligned}
+\end{equation}
+This baseline layer tests whether excess closure can be generated by degree heterogeneity alone. Under the spillover hypothesis, persistent positive gaps $\Delta T_t$ and $\Delta Tri_t$ are expected.
+
+\subsection{Homophily decomposition}
+The homophily layer asks whether the baseline closure excess remains once links are compared within similarity-constrained opportunity sets. Countries with similar geography, development profile, and institutional alignment may trade disproportionately even without autonomous neighborhood spillovers.
+
+The second null layer introduces staged homophily-preserving rewiring. Let $X^{(s)}$ denote the constraint set at stage $s$ (for example continent, income group, subregion, and institutional blocks). The stage-specific transitivity gap is:
+\begin{equation}
+\Delta T^{(s)}_t = T_{obs,t}-\mathbb{E}\left[T_{null,t}\mid X^{(s)}\right].
+\end{equation}
+The fraction of baseline excess closure explained by stage $s$ is summarized as:
+\begin{equation}
+\eta^{(s)}_t = 1-\frac{\Delta T^{(s)}_t}{\Delta T^{(0)}_t},
+\end{equation}
+where $s=0$ is the degree-only benchmark. A large $\eta^{(s)}_t$ implies that apparent closure is mostly compositional rather than autonomous propagation.
+
+A practical advantage of the staged design is that it produces directly comparable diagnostics across years and mechanisms. The paper therefore uses selected-year benchmark tables, full-year trajectories, and null-distribution plots to verify both magnitude and stability of attenuation.
+
+\subsection{Dynamic formation}
+Dyadic logit models are estimated with year fixed effects and clustered standard errors:
+\begin{equation}
+\begin{aligned}
+\operatorname{logit}\left(P(link_{ij,t}=1)\right)
+&=\alpha_t + \beta_1 link_{ij,t-1} + \beta_2 CN_{ij,t-1} \\
+&\quad + \beta_3 deg_{i,t-1}+\beta_4 deg_{j,t-1}+\varepsilon_{ij,t},
+\end{aligned}
+\end{equation}
+where $CN_{ij,t-1}$ is common-neighbor exposure and $deg_{i,t-1},deg_{j,t-1}$ are node-level opportunity controls. This equation separates three mechanisms that are confounded in static clustering: persistence ($\beta_1$), local closure ($\beta_2$), and degree-driven matching ($\beta_3,\beta_4$).
+
+Extended specifications add deeper lags and weighted persistence terms:
+\begin{equation}
+\begin{aligned}
+\operatorname{logit}\left(P(link_{ij,t}=1)\right)
+&=\alpha_t+\sum_{\ell=1}^{2}\beta_{\ell}link_{ij,t-\ell}
++\sum_{\ell=1}^{2}\gamma_{\ell}CN_{ij,t-\ell} \\
+&\quad +\delta\log\left(1+w_{ij,t-1}\right)
++\phi_i\,str_{i,t-1}+\phi_j\,str_{j,t-1}+u_{ij,t}.
+\end{aligned}
+\end{equation}
+If spillovers operate as autonomous neighborhood propagation, $\beta_2$ and/or $\gamma_\ell$ should remain positive after persistence and degree controls. If weighted relationship depth is the main force, adding $\log(1+w_{ij,t-1})$ and lagged strengths should improve fit and attenuate binary persistence coefficients.
+
+Across all dynamic models, inference is based on dyad-clustered standard errors with year fixed effects. This addresses serial dependence in pair outcomes and global-year confounders while preserving identification from within-dyad temporal variation.
+
+\subsection{Pair-level enrichment and concentration of surprise}
+For each pair-year, the simulation-implied link probability is estimated as
+\begin{equation}
+\widehat p^{null}_{ij,t}=\frac{1}{M}\sum_{m=1}^{M}A^{(m)}_{ij,t},
+\end{equation}
+and pair-level surprise is defined by
+\begin{equation}
+S_{ij,t}=A_{ij,t}-\widehat p^{null}_{ij,t}.
+\end{equation}
+Positive $S_{ij,t}$ indicates a link that appears more often in observed data than under the benchmark null process. Group-level concentration is then measured by
+\begin{equation}
+\bar S_{g,t}=\frac{1}{|\mathcal P_{g,t}|}\sum_{(i,j)\in\mathcal P_{g,t}}S_{ij,t},
+\end{equation}
+where $g$ indexes pair classes (for example intra- versus inter-continent). This layer is useful because it translates aggregate closure into economically interpretable locations of excess linkage.
+
+\subsection{Sectoral heterogeneity extension}
+Sectoral heterogeneity is implemented as an extension of pair-level enrichment rather than a separate identification core. This layer evaluates whether surprise concentration is broad-based or concentrated in specific product groups.
+
+For sector $c$, define
+\begin{equation}
+S^{(c)}_{ij,t}=A^{(c)}_{ij,t}-\widehat p^{null,(c)}_{ij,t},
+\end{equation}
+and aggregate by sector-year as
+\begin{equation}
+\bar S_{c,t}=\frac{1}{|\mathcal P_{c,t}|}\sum_{(i,j)\in\mathcal P_{c,t}} S^{(c)}_{ij,t}.
+\end{equation}
+This extension tests whether the same mechanism decomposition found at the aggregate level is homogeneous across product groups or concentrated in specific sectors.
+
+\subsection{Weighted and directed robustness}
+Binary undirected metrics can miss asymmetry and value concentration. Robustness therefore includes directed reciprocity and weighted closure. For directed adjacency $D_{ij,t}$, reciprocity is
+\begin{equation}
+R_t=\frac{\sum_{i\ne j}D_{ij,t}D_{ji,t}}{\sum_{i\ne j}D_{ij,t}}.
+\end{equation}
+For bilateral values $w_{ij,t}$, weighted reciprocity is
+\begin{equation}
+R^w_t=\frac{\sum_{i\ne j}\min\{w_{ij,t},w_{ji,t}\}}{\sum_{i\ne j}w_{ij,t}},
+\end{equation}
+and weighted triangle intensity is summarized by
+\begin{equation}
+C^w_t=\frac{1}{|\tau_t|}\sum_{(i,j,k)\in\tau_t}\left(\tilde w_{ij,t}\tilde w_{jk,t}\tilde w_{ik,t}\right)^{1/3},
+\end{equation}
+where $\tilde w$ is normalized edge weight and $\tau_t$ is the set of closed triplets. If conclusions about spillovers are structural rather than metric-specific, attenuation under homophily controls and weak residual neighborhood effects should persist in these weighted/directed diagnostics.
+
+\section{Results}
+\subsection{Baseline clustering versus degree-preserving nulls}
+Observed transitivity exceeds null means in all years, and the magnitude is economically large rather than marginal. Table-level comparisons for benchmark years show that observed transitivity is consistently well above the degree-preserving counterfactual, while one-sided p-values remain at conventional significance thresholds throughout the sample. This pattern suggests that the baseline network cannot be explained by degree structure alone.
+
+Before turning to richer controls, it is useful to distinguish two dimensions of this baseline gap: normalized closure (transitivity) and absolute local density (triangles). The former captures relative clustering intensity; the latter captures how many triplets close in levels. Both move in the same direction, which increases confidence that the result is not a metric artifact.
+
+\input{latex/intext_table_baseline_selected.tex}
+
+The selected-year table also illustrates persistence of the baseline finding across distinct global periods (late 1990s expansion, post-2008 reconfiguration, and the most recent sample years). This intertemporal stability is important because it reduces the likelihood that results are driven by any single structural break.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/observed_vs_null_transitivity.png}
+\caption{Observed versus null transitivity over time.}
+\label{fig:transitivity}
+\end{figure}
+
+Figure~\ref{fig:transitivity} makes clear that the transitivity gap is not episodic: observed and null series remain separated throughout the panel. The gradual movement in levels over time is secondary to the persistent vertical distance between the two lines, which is the core signal under this benchmark.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/observed_vs_null_triangles.png}
+\caption{Observed versus null triangle counts over time.}
+\label{fig:triangles}
+\end{figure}
+
+Figure~\ref{fig:triangles} provides a levels-based counterpart. The observed network closes substantially more triplets than expected from degree-preserving randomization, reinforcing the baseline interpretation of strong clustering. On its own, this evidence could be read as spillover-consistent, but it remains silent on whether clustering is driven by externalities or by assortative composition.
+
+\subsection{Homophily decomposition}
+The homophily decomposition addresses that identification problem directly. Once rewiring preserves similarity dimensions (geography and development groupings, with institutional extensions), transitivity gaps are strongly attenuated. In many specifications, residual gaps become small enough to be statistically fragile, indicating that much of the baseline ``excess'' is compositional.
+
+Conceptually, this is the pivotal result of the paper: the baseline deviation from degree-preserving nulls is real, but it does not automatically imply autonomous network spillovers. A large share can be rationalized by who is likely to trade with whom given structural similarity.
+
+\input{latex/intext_table_homophily_stage_summary.tex}
+
+The stage-summary table shows this attenuation transparently: as controls accumulate, average gaps contract. The progression across stages matters more than any single row, because it reveals how explanatory power shifts from topology-only benchmarks to composition-aware benchmarks.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/intra_inter_surprise_gap_trends.png}
+\caption{Intra- versus inter-continent surprise trends.}
+\label{fig:intra_inter}
+\end{figure}
+
+Figure~\ref{fig:intra_inter} complements the table by showing where composition bites most strongly: intra-group versus inter-group structure. The gap in surprise trends is informative about the degree to which clustering can be generated by partner similarity rather than neighborhood externalities per se.
+
+\subsection{Weighted and directed robustness}
+The undirected baseline may hide directional structure, so directed and weighted metrics are additionally examined. The directed summary in Table~\ref{tab:intext_directed_summary} shows that reciprocity and clustering remain above corresponding null benchmarks on average, indicating non-random directional organization. At the same time, these directional departures are consistent with persistence-rich bilateral structure and do not overturn the homophily attenuation result.
+
+\input{latex/intext_table_directed_summary.tex}
+
+\subsection{Dynamic and weighted evidence}
+Dynamic estimates provide a second identification lens. In binary specifications, lagged links strongly predict continuation, confirming high persistence in bilateral trade relationships. However, once persistence and degree controls are included, immediate common-neighbor effects are weak and often negative, which is difficult to reconcile with a strong short-run triangle-closure mechanism.
+
+Adding richer lag structures improves fit and allows delayed effects, but the most consequential result appears when weighted lags are introduced. The weighted extension substantially improves model fit and reduces the binary lag coefficient, implying that relationship intensity captures a large part of apparent binary persistence.
+
+\input{latex/appendix_table_dynamic_models.tex}
+\input{latex/intext_table_weighted_milestones.tex}
+
+Read jointly, these tables indicate that persistence is not merely whether a link existed, but how strong that link already was. This distinction matters for mechanism: intensity-dependent persistence is more consistent with relationship capital and fixed-cost dynamics than with generalized neighborhood contagion.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/weighted_clustering_reciprocity_trends.png}
+\caption{Weighted reciprocity and weighted clustering: observed vs null.}
+\label{fig:weighted}
+\end{figure}
+
+Finally, Figure~\ref{fig:weighted} shows that weighted structure remains highly non-random, especially for reciprocity, but this does not overturn the homophily result. Instead, it sharpens interpretation: the data support persistent, intensity-rich bilateral structure, while evidence for independent topology-driven spillovers remains limited after composition and dynamics are accounted for.
+
+\subsection{Sectoral heterogeneity and policy windows}
+Aggregate clustering can mask substantial cross-sector variation. Table~\ref{tab:intext_sector_top_surprise} reports the highest-surprise sectors in the decomposition, highlighting that spillover-like patterns are not uniform across product groups. This heterogeneity is consistent with differences in value-chain organization, product complexity, and regional concentration.
+
+\input{latex/intext_table_sector_top_surprise.tex}
+
+Figure~\ref{fig:sectoral_exporter} and Figure~\ref{fig:sectoral_timeseries} further show that sectoral spillover signatures vary both by exporter composition and over time. The ranking of sectors by surprise is therefore dynamic rather than fixed, reinforcing the need for panel-based decomposition rather than single-year inference.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/exporter_category_spillover.png}
+\caption{Exporter-category heterogeneity in spillover-related metrics.}
+\label{fig:sectoral_exporter}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/category_timeseries.png}
+\caption{Category-level spillover time series.}
+\label{fig:sectoral_timeseries}
+\end{figure}
+
+Finally, Figure~\ref{fig:policy_windows} summarizes changes around major policy windows and global shocks. The response pattern is not a monotone break but a sequence of adjustments, consistent with gradual network reconfiguration layered on top of strong dyadic persistence.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/policy_windows_spillover.png}
+\caption{Spillover-related dynamics around major policy windows.}
+\label{fig:policy_windows}
+\end{figure}
+
+Taken together, the sectoral and policy-window evidence connects the macro network findings to economically interpretable margins. High-surprise sectors are concentrated where production chains are complex and partner substitution is limited, while policy-window responses indicate that topology adjusts with frictions but does so gradually because pre-existing high-intensity relationships anchor the network.
+
+\subsection{Map evidence: continental hubs and homophily}
+To connect the global metrics to concrete geographic structure, the interactive map workflow is used and one representative year (2024) is summarized by selecting the largest trading hub in each continent. Hub size is measured by total bilateral trade value (exports plus imports), while the homophily diagnostics are computed from the same pair-level enriched dataset used in the main decomposition.
+
+\input{latex/intext_table_section13c_hub_homophily.tex}
+
+Table~\ref{tab:section13c_hub_homophily} links map-based examples directly to the paper's mechanism tests. Across continental hubs, the share of intra-continent links is non-trivial and the intra-versus-inter surprise comparison is often positive, which is consistent with similarity-based concentration in partner formation. The signs are not uniform across all hubs, which is expected given strong sectoral and institutional heterogeneity, but the dominant pattern remains that geography and composition systematically shape where closure appears strongest.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/section13c_network_zaf_2024.png}
+\caption{Country network map: South Africa hub and its top bilateral partners (2024).}
+\label{fig:section13c_map_zaf}
+\vspace{0.3em}
+\footnotesize South Africa's map shows a regionally concentrated Southern and continental footprint with selected extra-regional ties, matching the homophily result that similarity-based structure explains an important share of local closure.
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/section13c_network_usa_2024.png}
+\caption{Country network map: United States hub and its top bilateral partners (2024).}
+\label{fig:section13c_map_usa}
+\vspace{0.3em}
+\footnotesize The United States map combines dense same-region integration with broad global links, indicating that high connectivity can coexist with strong compositional organization rather than purely random spillover propagation.
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/section13c_network_chn_2024.png}
+\caption{Country network map: China hub and its top bilateral partners (2024).}
+\label{fig:section13c_map_chn}
+\vspace{0.3em}
+\footnotesize China's map highlights a strong Asian neighborhood core with major cross-region corridors, consistent with the paper's finding that geography and composition shape where clustering is strongest.
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/section13c_network_deu_2024.png}
+\caption{Country network map: Germany hub and its top bilateral partners (2024).}
+\label{fig:section13c_map_deu}
+\vspace{0.3em}
+\footnotesize Germany's map shows especially dense European partner concentration, visually reinforcing the attenuation of apparent spillovers once homophily constraints are introduced.
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/section13c_network_aus_2024.png}
+\caption{Country network map: Australia hub and its top bilateral partners (2024).}
+\label{fig:section13c_map_aus}
+\vspace{0.3em}
+\footnotesize Australia's map displays a selective Pacific and Asia-facing structure with fewer dense continental alternatives, which is consistent with network formation shaped by composition and regional matching constraints.
+\end{figure}
+
+Figures~\ref{fig:section13c_map_zaf}--\ref{fig:section13c_map_aus} replace the single aggregate map with country-specific network views, which are more informative about partner structure. The five maps show that major hubs are embedded in geographically and compositionally structured neighborhoods rather than random global closure. This pattern is consistent with the attenuation results from staged homophily nulls: once similarity constraints are imposed, a substantial share of baseline excess clustering is absorbed.
+
+\subsection{Integrated interpretation across evidence layers}
+Putting all sections together yields a coherent hierarchy of explanations. Baseline null rejection establishes that global trade networks are far from degree-random. Homophily-constrained nulls then show that a large share of that excess closure is attributable to assortative composition. Dynamic models further indicate that continuation and relationship depth dominate short-run common-neighbor closure in predicting link formation. Weighted and directed robustness checks confirm that this interpretation is not an artifact of undirected binary measurement.
+
+This integrated reading is important because each layer answers a different counterfactual. The baseline asks, ``Is the network non-random given degree?'' The homophily layer asks, ``How much of non-randomness is compositional?'' The dynamic layer asks, ``What predicts year-to-year link realization after persistence controls?'' The weighted/directed layer asks, ``Do conclusions survive richer link representations?'' The common answer across these counterfactuals is that composition and persistence explain more than autonomous topology-driven spillover.
+
+\section{Discussion}
+The combined evidence supports a compositional interpretation of global trade-network clustering. Baseline deviations from degree-preserving nulls are economically large and statistically robust, so the data clearly reject a purely random benchmark. However, the staged homophily results show that these deviations should not be interpreted mechanically as spillovers. Once similarity constraints are introduced, much of the apparent excess closure is absorbed, implying that network topology alone overstates externality-driven formation.
+
+This distinction helps reconcile seemingly conflicting facts in the literature. On the one hand, trade networks are dense, clustered, and persistent, consistent with prior work on non-random topology and relational frictions. On the other hand, the dynamic estimates indicate that short-run common-neighbor effects are limited once persistence and node-level structure are controlled. In other words, there is strong dependence in trade links, but the dependence is better characterized as relationship persistence and assortative matching than as autonomous triangle-closing contagion.
+
+The weighted evidence sharpens this interpretation further. When lagged bilateral intensity is included, model fit improves substantially and binary persistence attenuates. This pattern suggests that the economically relevant state variable is not simply whether two countries traded last period, but how strongly they traded. Such intensity-dependent persistence is consistent with sunk costs, learning, contract-specific capital, and repeated exchange mechanisms that make existing relationships resilient over time.
+
+The heterogeneity modules align with this mechanism-based reading. Sectoral decomposition and policy-window dynamics reveal that adjustments are uneven across product groups and time intervals, but these shifts occur around a stable backbone of persistent dyads. This is exactly the pattern one would expect when relationship capital and compositional matching dominate generalized local contagion.
+
+From a policy perspective, these results caution against broad claims that network effects alone will diffuse trade opportunities through third-country channels. Policies that reduce bilateral frictions and strengthen relationship depth---for example through standards alignment, logistics reliability, and partner-specific information---are more directly aligned with the empirical mechanisms identified here. Likewise, resilience strategies should focus not only on partner count diversification, but also on the substitutability and robustness of high-intensity dyadic links.
+
+At a broader level, the paper underscores a methodological point for empirical network economics: conclusions about spillovers depend critically on the benchmark. Degree-preserving nulls are informative but incomplete; adding composition-aware constraints and dynamic controls materially changes inference. For applied work in international economics, triangulating across these identification layers yields more credible mechanism statements than relying on any single lens.
+
+\section{Conclusion}
+This paper revisits spillover claims in international trade network formation using a layered empirical design. The core identification block contains three strategies: simulation-based null-model inference, staged homophily decomposition, and dynamic dyadic modeling with weighted persistence terms. In addition, pair-level enrichment is used to localize where residual surprise is concentrated; sectoral analysis is implemented as an extension of that pair-enrichment layer; and weighted/directed modules provide representation-robustness checks. Across these layers, the evidence points to a common conclusion. Global trade networks are strongly non-random and highly persistent, but much of the observed clustering that appears as ``spillover'' under simple benchmarks is explained by assortative structure and bilateral relationship depth.
+
+The contribution is both substantive and methodological. Substantively, the results temper interpretations of strong autonomous topology-driven spillovers in aggregate trade links. Methodologically, they show the value of moving from degree-only benchmarks to composition-aware nulls and then to dynamic specifications that separate extensive-margin persistence from intensity-driven dependence. This layered design helps map descriptive regularities to plausible economic mechanisms.
+
+Several limitations remain. The analysis is built on observed bilateral outcomes and cannot fully resolve policy endogeneity or all latent dyad-level shocks. Homophily constraints, while richer than degree-only nulls, still abstract from some frictions unless explicitly modeled. Dynamic reduced-form estimates also do not by themselves deliver fully structural causal parameters. These limitations imply that the current conclusions should be interpreted as mechanism-consistent rather than final causal identification.
+
+Future research can build on this framework in three directions. First, incorporating richer gravity covariates and policy shocks in quasi-experimental designs would sharpen causal inference on third-country effects. Second, product-level multilayer models could test whether spillovers operate across sectors even when aggregate dyadic spillovers are weak. Third, linking macro bilateral patterns to firm-level customs data would allow direct observation of partner switching, contract persistence, and the micro-foundations of intensity dependence.
+
+Overall, the paper suggests that understanding trade-network dynamics requires distinguishing topology from composition and persistence from propagation. Doing so changes both academic interpretation and policy priorities, shifting emphasis from generic contagion narratives toward compatibility, relationship capital, and resilience in key bilateral links.
+
+\section*{Data availability}
+BACI is available from CEPII. Replication files for this project are available at \url{https://github.com/your-username/BACI_HS92_V202601}.
+
+\appendix
+\section{Additional tables and figures}
+\input{latex/appendix_table_baseline_full.tex}
+\input{latex/appendix_table_homophily_full.tex}
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{jie_references}
+
+\end{document}

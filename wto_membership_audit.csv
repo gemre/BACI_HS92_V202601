@@ -1,0 +1,239 @@
+country_code,country_name,country_iso2,country_iso3,continent,wto_member,wto_source_name,wto_status_start_year,wto_status_basis
+16,American Samoa,AS,ASM,Oceania,NO,,,
+60,Bermuda,BM,BMU,Americas,NO,,,
+92,Br. Virgin Isds,VG,VGB,Americas,NO,,,
+136,Cayman Isds,KY,CYM,Americas,NO,,,
+162,Christmas Isds,CX,CXR,Oceania,NO,,,
+166,Cocos Isds,CC,CCK,Oceania,NO,,,
+184,Cook Isds,CK,COK,Oceania,NO,,,
+232,Eritrea,ER,ERI,Africa,NO,,,
+258,French Polynesia,PF,PYF,Oceania,NO,,,
+275,State of Palestine,PS,PSE,Asia,NO,,,
+292,Gibraltar,GI,GIB,Europe,NO,,,
+296,Kiribati,KI,KIR,Oceania,NO,,,
+304,Greenland,GL,GRL,Americas,NO,,,
+316,Guam,GU,GUM,Oceania,NO,,,
+408,Dem. People's Rep. of Korea,KP,PRK,Asia,NO,,,
+500,Montserrat,MS,MSR,Americas,NO,,,
+520,Nauru,NR,NRU,Oceania,NO,,,
+533,Aruba,AW,ABW,Americas,NO,,,
+540,New Caledonia,NC,NCL,Oceania,NO,,,
+562,Niger,NE,NER,Africa,NO,,,
+570,Niue,NU,NIU,Oceania,NO,,,
+574,Norfolk Isds,NF,NFK,Oceania,NO,,,
+580,N. Mariana Isds,MP,MNP,Oceania,NO,,,
+583,FS Micronesia,FM,FSM,Oceania,NO,,,
+584,Marshall Isds,MH,MHL,Oceania,NO,,,
+585,Palau,PW,PLW,Oceania,NO,,,
+612,Pitcairn,PN,PCN,Oceania,NO,,,
+654,Saint Helena,SH,SHN,Africa,NO,,,
+660,Anguilla,AI,AIA,Americas,NO,,,
+674,San Marino,SM,SMR,Europe,NO,,,
+772,Tokelau,TK,TKL,Oceania,NO,,,
+796,Turks and Caicos Isds,TC,TCA,Americas,NO,,,
+798,Tuvalu,TV,TUV,Oceania,NO,,,
+876,Wallis and Futuna Isds,WF,WLF,Oceania,NO,,,
+12,Algeria,DZ,DZA,Africa,OBSERVER,Algeria,1995,application
+20,Andorra,AD,AND,Europe,OBSERVER,Andorra,1997,application
+31,Azerbaijan,AZ,AZE,Europe,OBSERVER,Azerbaijan,1997,application
+44,Bahamas,BS,BHS,Americas,OBSERVER,Bahamas,2001,application
+64,Bhutan,BT,BTN,Asia,OBSERVER,Bhutan,1999,application
+70,Bosnia Herzegovina,BA,BIH,Europe,OBSERVER,Bosnia and Herzegovina,1999,application
+112,Belarus,BY,BLR,Europe,OBSERVER,Belarus,1995,application
+226,Equatorial Guinea,GQ,GNQ,Africa,OBSERVER,Equatorial Guinea,2007,application
+231,Ethiopia,ET,ETH,Africa,OBSERVER,Ethiopia,2003,application
+364,Iran,IR,IRN,Asia,OBSERVER,Iran,1996,application
+368,Iraq,IQ,IRQ,Asia,OBSERVER,Iraq,2004,application
+422,Lebanon,LB,LBN,Asia,OBSERVER,Lebanon,1999,application
+434,Libya,LY,LBY,Africa,OBSERVER,Libya,2004,application
+528,Netherlands,NL,NLD,Europe,OBSERVER,Curaçao,2019,application
+678,Sao Tome and Principe,ST,STP,Africa,OBSERVER,São Tomé and Príncipe,2005,application
+688,Serbia,RS,SRB,Europe,OBSERVER,Serbia,2004,application
+706,Somalia,SO,SOM,Africa,OBSERVER,Somalia,2015,application
+728,South Sudan,SS,SSD,Africa,OBSERVER,South Sudan,2017,application
+729,Sudan,SD,SDN,Africa,OBSERVER,Sudan,1995,application
+736,Sudan (...2011),SD,SDN,Africa,OBSERVER,Sudan,1995,application
+760,Syria,SY,SYR,Asia,OBSERVER,Syria,2001,application
+795,Turkmenistan,TM,TKM,Asia,OBSERVER,Turkmenistan,2021,application
+860,Uzbekistan,UZ,UZB,Asia,OBSERVER,Uzbekistan,1995,application
+86,Br. Indian Ocean Terr.,IO,IOT,Africa,UNKNOWN,,,
+175,Mayotte (Overseas France),YT,MYT,Africa,UNKNOWN,,,
+200,Czechoslovakia (...1992),CS,CSK,Unknown,UNKNOWN,,,
+238,Falkland Isds (Malvinas),FK,FLK,Americas,UNKNOWN,,,
+260,Fr. South Antarctic Terr.,TF,ATF,Africa,UNKNOWN,,,
+278,Dem. Rep. of Germany (...1990),DD,DDR,Unknown,UNKNOWN,,,
+490,"Other Asia, nes",,S19,Unknown,UNKNOWN,,,
+516,Namibia,,NAM,Africa,UNKNOWN,,,
+530,Netherlands Antilles (...2010),AN,ANT,Unknown,UNKNOWN,,,
+531,CuraÃ§ao,CW,CUW,Americas,UNKNOWN,,,
+534,Saint Maarten,SX,SXM,Americas,UNKNOWN,,,
+535,Bonaire,BQ,BES,Americas,UNKNOWN,,,
+652,Saint BarthÃ©lemy,BL,BLM,Americas,UNKNOWN,,,
+666,Saint Pierre and Miquelon,PM,SPM,Americas,UNKNOWN,,,
+697,"Europe EFTA, nes",,R20,Unknown,UNKNOWN,,,
+711,Southern African Customs Union (...1999),,ZA1,Unknown,UNKNOWN,,,
+810,USSR (...1990),SU,SUN,Unknown,UNKNOWN,,,
+849,US Misc. Pacific Isds,PU,PUS,Unknown,UNKNOWN,,,
+891,Serbia and Montenegro (...2005),CS,SCG,Unknown,UNKNOWN,,,
+4,Afghanistan,AF,AFG,Asia,YES,Afghanistan,2016,accession
+8,Albania,AL,ALB,Europe,YES,Albania,2000,accession
+24,Angola,AO,AGO,Africa,YES,Angola,1995,gatt_founder
+28,Antigua and Barbuda,AG,ATG,Americas,YES,Antigua and Barbuda,1995,gatt_founder
+32,Argentina,AR,ARG,Americas,YES,Argentina,1995,gatt_founder
+36,Australia,AU,AUS,Oceania,YES,Australia,1995,gatt_founder
+40,Austria,AT,AUT,Europe,YES,Austria,1995,gatt_founder
+48,Bahrain,BH,BHR,Asia,YES,Bahrain,1995,gatt_founder
+50,Bangladesh,BD,BGD,Asia,YES,Bangladesh,1995,gatt_founder
+51,Armenia,AM,ARM,Europe,YES,Armenia,2003,accession
+52,Barbados,BB,BRB,Americas,YES,Barbados,1995,gatt_founder
+56,Belgium,BE,BEL,Europe,YES,Belgium,1995,gatt_founder
+58,Belgium-Luxembourg (...1998),BE,BEL,Europe,YES,Belgium,1995,gatt_founder
+68,Bolivia (Plurinational State of),BO,BOL,Americas,YES,Bolivia,1995,gatt_founder
+72,Botswana,BW,BWA,Africa,YES,Botswana,1995,gatt_founder
+76,Brazil,BR,BRA,Americas,YES,Brazil,1995,gatt_founder
+84,Belize,BZ,BLZ,Americas,YES,Belize,1995,gatt_founder
+90,Solomon Isds,SB,SLB,Oceania,YES,Solomon Islands,1995,gatt_founder
+96,Brunei Darussalam,BN,BRN,Asia,YES,Brunei,1995,gatt_founder
+100,Bulgaria,BG,BGR,Europe,YES,Bulgaria,1996,accession
+104,Myanmar,MM,MMR,Asia,YES,Myanmar,1995,gatt_founder
+108,Burundi,BI,BDI,Africa,YES,Burundi,1995,gatt_founder
+116,Cambodia,KH,KHM,Asia,YES,Cambodia,2004,accession
+120,Cameroon,CM,CMR,Africa,YES,Cameroon,1995,gatt_founder
+124,Canada,CA,CAN,Americas,YES,Canada,1995,gatt_founder
+132,Cabo Verde,CV,CPV,Africa,YES,Cape Verde,2008,accession
+140,Central African Rep.,CF,CAF,Africa,YES,Central African Republic,1995,gatt_founder
+144,Sri Lanka,LK,LKA,Asia,YES,Sri Lanka,1995,gatt_founder
+148,Chad,TD,TCD,Africa,YES,Chad,1995,gatt_founder
+152,Chile,CL,CHL,Americas,YES,Chile,1995,gatt_founder
+156,China,CN,CHN,Asia,YES,China,2001,accession
+170,Colombia,CO,COL,Americas,YES,Colombia,1995,gatt_founder
+174,Comoros,KM,COM,Africa,YES,Comoros,2024,accession
+178,Congo,CG,COG,Africa,YES,"Congo, Republic of the",1995,gatt_founder
+180,Dem. Rep. of the Congo,CD,COD,Africa,YES,"Congo, Democratic Republic of the",1995,gatt_founder
+188,Costa Rica,CR,CRI,Americas,YES,Costa Rica,1995,gatt_founder
+191,Croatia,HR,HRV,Europe,YES,Croatia,2000,accession
+192,Cuba,CU,CUB,Americas,YES,Cuba,1995,gatt_founder
+196,Cyprus,CY,CYP,Asia,YES,Cyprus,1995,gatt_founder
+203,Czechia,CZ,CZE,Europe,YES,Czech Republic,1995,gatt_founder
+204,Benin,BJ,BEN,Africa,YES,Benin,1995,gatt_founder
+208,Denmark,DK,DNK,Europe,YES,Denmark,1995,gatt_founder
+212,Dominica,DM,DMA,Americas,YES,Dominica,1995,gatt_founder
+214,Dominican Rep.,DO,DOM,Americas,YES,Dominican Republic,1995,gatt_founder
+218,Ecuador,EC,ECU,Americas,YES,Ecuador,1996,accession
+222,El Salvador,SV,SLV,Americas,YES,El Salvador,1995,gatt_founder
+233,Estonia,EE,EST,Europe,YES,Estonia,1999,accession
+242,Fiji,FJ,FJI,Oceania,YES,Fiji,1995,gatt_founder
+246,Finland,FI,FIN,Europe,YES,Finland,1995,gatt_founder
+251,France,FR,FRA,Europe,YES,France,1995,gatt_founder
+262,Djibouti,DJ,DJI,Africa,YES,Djibouti,1995,gatt_founder
+266,Gabon,GA,GAB,Africa,YES,Gabon,1995,gatt_founder
+268,Georgia,GE,GEO,Europe,YES,Georgia,2000,accession
+270,Gambia,GM,GMB,Africa,YES,Gambia,1995,gatt_founder
+276,Germany,DE,DEU,Europe,YES,Germany,1995,gatt_founder
+280,Fed. Rep. of Germany (...1990),DE,DEU,Europe,YES,Germany,1995,gatt_founder
+288,Ghana,GH,GHA,Africa,YES,Ghana,1995,gatt_founder
+300,Greece,GR,GRC,Europe,YES,Greece,1995,gatt_founder
+308,Grenada,GD,GRD,Americas,YES,Grenada,1995,gatt_founder
+320,Guatemala,GT,GTM,Americas,YES,Guatemala,1995,gatt_founder
+324,Guinea,GN,GIN,Africa,YES,Guinea,1995,gatt_founder
+328,Guyana,GY,GUY,Americas,YES,Guyana,1995,gatt_founder
+332,Haiti,HT,HTI,Americas,YES,Haiti,1995,gatt_founder
+340,Honduras,HN,HND,Americas,YES,Honduras,1995,gatt_founder
+344,"China, Hong Kong SAR",HK,HKG,Asia,YES,"Hong Kong, China",1995,gatt_founder
+348,Hungary,HU,HUN,Europe,YES,Hungary,1995,gatt_founder
+352,Iceland,IS,ISL,Europe,YES,Iceland,1995,gatt_founder
+360,Indonesia,ID,IDN,Asia,YES,Indonesia,1995,gatt_founder
+372,Ireland,IE,IRL,Europe,YES,Ireland,1995,gatt_founder
+376,Israel,IL,ISR,Asia,YES,Israel,1995,gatt_founder
+380,Italy,IT,ITA,Europe,YES,Italy,1995,gatt_founder
+384,CÃ´te d'Ivoire,CI,CIV,Africa,YES,Côte d'Ivoire,1995,gatt_founder
+388,Jamaica,JM,JAM,Americas,YES,Jamaica,1995,gatt_founder
+392,Japan,JP,JPN,Asia,YES,Japan,1995,gatt_founder
+398,Kazakhstan,KZ,KAZ,Europe,YES,Kazakhstan,2015,accession
+400,Jordan,JO,JOR,Asia,YES,Jordan,2000,accession
+404,Kenya,KE,KEN,Africa,YES,Kenya,1995,gatt_founder
+410,Rep. of Korea,KR,KOR,Asia,YES,"Korea, Republic of",1995,gatt_founder
+414,Kuwait,KW,KWT,Asia,YES,Kuwait,1995,gatt_founder
+417,Kyrgyzstan,KG,KGZ,Asia,YES,Kyrgyzstan,1998,accession
+418,Lao People's Dem. Rep.,LA,LAO,Asia,YES,Laos,2013,accession
+426,Lesotho,LS,LSO,Africa,YES,Lesotho,1995,gatt_founder
+428,Latvia,LV,LVA,Europe,YES,Latvia,1999,accession
+430,Liberia,LR,LBR,Africa,YES,Liberia,2016,accession
+440,Lithuania,LT,LTU,Europe,YES,Lithuania,2001,accession
+442,Luxembourg,LU,LUX,Europe,YES,Luxembourg,1995,gatt_founder
+446,"China, Macao SAR",MO,MAC,Asia,YES,"Macao, China",1995,gatt_founder
+450,Madagascar,MG,MDG,Africa,YES,Madagascar,1995,gatt_founder
+454,Malawi,MW,MWI,Africa,YES,Malawi,1995,gatt_founder
+458,Malaysia,MY,MYS,Asia,YES,Malaysia,1995,gatt_founder
+462,Maldives,MV,MDV,Asia,YES,Maldives,1995,gatt_founder
+466,Mali,ML,MLI,Africa,YES,Mali,1995,gatt_founder
+470,Malta,MT,MLT,Europe,YES,Malta,1995,gatt_founder
+478,Mauritania,MR,MRT,Africa,YES,Mauritania,1995,gatt_founder
+480,Mauritius,MU,MUS,Africa,YES,Mauritius,1995,gatt_founder
+484,Mexico,MX,MEX,Americas,YES,Mexico,1995,gatt_founder
+496,Mongolia,MN,MNG,Asia,YES,Mongolia,1997,accession
+498,Rep. of Moldova,MD,MDA,Europe,YES,Moldova,2001,accession
+499,Montenegro,ME,MNE,Europe,YES,Montenegro,2012,accession
+504,Morocco,MA,MAR,Africa,YES,Morocco,1995,gatt_founder
+508,Mozambique,MZ,MOZ,Africa,YES,Mozambique,1995,gatt_founder
+512,Oman,OM,OMN,Asia,YES,Oman,2000,accession
+524,Nepal,NP,NPL,Asia,YES,Nepal,2004,accession
+548,Vanuatu,VU,VUT,Oceania,YES,Vanuatu,2012,accession
+554,New Zealand,NZ,NZL,Oceania,YES,New Zealand,1995,gatt_founder
+558,Nicaragua,NI,NIC,Americas,YES,Nicaragua,1995,gatt_founder
+566,Nigeria,NG,NGA,Africa,YES,Nigeria,1995,gatt_founder
+579,Norway,NO,NOR,Europe,YES,Norway,1995,gatt_founder
+586,Pakistan,PK,PAK,Asia,YES,Pakistan,1995,gatt_founder
+591,Panama,PA,PAN,North America,YES,Panama,1997,accession
+598,Papua New Guinea,PG,PNG,Oceania,YES,Papua New Guinea,1995,gatt_founder
+600,Paraguay,PY,PRY,Americas,YES,Paraguay,1995,gatt_founder
+604,Peru,PE,PER,Americas,YES,Peru,1995,gatt_founder
+608,Philippines,PH,PHL,Asia,YES,Philippines,1995,gatt_founder
+616,Poland,PL,POL,Europe,YES,Poland,1995,gatt_founder
+620,Portugal,PT,PRT,Europe,YES,Portugal,1995,gatt_founder
+624,Guinea-Bissau,GW,GNB,Africa,YES,Guinea-Bissau,1995,gatt_founder
+626,Timor-Leste,TL,TLS,Asia,YES,Timor-Leste,2024,accession
+634,Qatar,QA,QAT,Asia,YES,Qatar,1995,gatt_founder
+642,Romania,RO,ROU,Europe,YES,Romania,1995,gatt_founder
+643,Russian Federation,RU,RUS,Europe,YES,Russia,2012,accession
+646,Rwanda,RW,RWA,Africa,YES,Rwanda,1995,gatt_founder
+659,Saint Kitts and Nevis,KN,KNA,Americas,YES,Saint Kitts and Nevis,1995,gatt_founder
+662,Saint Lucia,LC,LCA,Americas,YES,Saint Lucia,1995,gatt_founder
+670,Saint Vincent and the Grenadines,VC,VCT,Americas,YES,Saint Vincent and the Grenadines,1995,gatt_founder
+682,Saudi Arabia,SA,SAU,Asia,YES,Saudi Arabia,2005,accession
+686,Senegal,SN,SEN,Africa,YES,Senegal,1995,gatt_founder
+690,Seychelles,SC,SYC,Africa,YES,Seychelles,2015,accession
+694,Sierra Leone,SL,SLE,Africa,YES,Sierra Leone,1995,gatt_founder
+699,India,IN,IND,Asia,YES,India,1995,gatt_founder
+702,Singapore,SG,SGP,Asia,YES,Singapore,1995,gatt_founder
+703,Slovakia,SK,SVK,Europe,YES,Slovakia,1995,gatt_founder
+704,Viet Nam,VN,VNM,Asia,YES,Vietnam,2007,accession
+705,Slovenia,SI,SVN,Europe,YES,Slovenia,1995,gatt_founder
+710,South Africa,ZA,ZAF,Africa,YES,South Africa,1995,gatt_founder
+716,Zimbabwe,ZW,ZWE,Africa,YES,Zimbabwe,1995,gatt_founder
+724,Spain,ES,ESP,Europe,YES,Spain,1995,gatt_founder
+740,Suriname,SR,SUR,Americas,YES,Suriname,1995,gatt_founder
+748,Eswatini,SZ,SWZ,Africa,YES,Eswatini,1995,gatt_founder
+752,Sweden,SE,SWE,Europe,YES,Sweden,1995,gatt_founder
+757,Switzerland,CH,CHE,Europe,YES,Switzerland,1995,gatt_founder
+762,Tajikistan,TJ,TJK,Asia,YES,Tajikistan,2013,accession
+764,Thailand,TH,THA,Asia,YES,Thailand,1995,gatt_founder
+768,Togo,TG,TGO,Africa,YES,Togo,1995,gatt_founder
+776,Tonga,TO,TON,Oceania,YES,Tonga,2007,accession
+780,Trinidad and Tobago,TT,TTO,Americas,YES,Trinidad and Tobago,1995,gatt_founder
+784,United Arab Emirates,AE,ARE,Asia,YES,United Arab Emirates,1995,gatt_founder
+788,Tunisia,TN,TUN,Africa,YES,Tunisia,1995,gatt_founder
+792,Turkiye,TR,TUR,Europe,YES,Turkey,1995,gatt_founder
+800,Uganda,UG,UGA,Africa,YES,Uganda,1995,gatt_founder
+804,Ukraine,UA,UKR,Europe,YES,Ukraine,2008,accession
+807,North Macedonia,MK,MKD,Europe,YES,North Macedonia,2003,accession
+818,Egypt,EG,EGY,Africa,YES,Egypt,1995,gatt_founder
+826,United Kingdom,GB,GBR,Europe,YES,United Kingdom,1995,gatt_founder
+834,United Rep. of Tanzania,TZ,TZA,Africa,YES,Tanzania,1995,gatt_founder
+842,USA,US,USA,Americas,YES,United States,1995,gatt_founder
+854,Burkina Faso,BF,BFA,Africa,YES,Burkina Faso,1995,gatt_founder
+858,Uruguay,UY,URY,Americas,YES,Uruguay,1995,gatt_founder
+862,Venezuela,VE,VEN,Americas,YES,Venezuela,1995,gatt_founder
+882,Samoa,WS,WSM,Oceania,YES,Samoa,2012,accession
+887,Yemen,YE,YEM,Asia,YES,Yemen,2014,accession
+894,Zambia,ZM,ZMB,Africa,YES,Zambia,1995,gatt_founder

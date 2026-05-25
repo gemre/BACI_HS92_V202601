@@ -1,0 +1,239 @@
+country_code,country_name,country_iso2,country_iso3,continent,continents
+4,Afghanistan,AF,AFG,Asia,Asia
+8,Albania,AL,ALB,Europe,Europe
+12,Algeria,DZ,DZA,Africa,Africa
+16,American Samoa,AS,ASM,Oceania,Oceania
+20,Andorra,AD,AND,Europe,Europe
+24,Angola,AO,AGO,Africa,Africa
+28,Antigua and Barbuda,AG,ATG,Americas,Americas
+31,Azerbaijan,AZ,AZE,Europe,Europe | Asia
+32,Argentina,AR,ARG,Americas,Americas
+36,Australia,AU,AUS,Oceania,Oceania
+40,Austria,AT,AUT,Europe,Europe
+44,Bahamas,BS,BHS,Americas,Americas
+48,Bahrain,BH,BHR,Asia,Asia
+50,Bangladesh,BD,BGD,Asia,Asia
+51,Armenia,AM,ARM,Europe,Europe | Asia
+52,Barbados,BB,BRB,Americas,Americas
+56,Belgium,BE,BEL,Europe,Europe
+58,Belgium-Luxembourg (...1998),BE,BEL,Europe,Europe
+60,Bermuda,BM,BMU,Americas,Americas
+64,Bhutan,BT,BTN,Asia,Asia
+68,Bolivia (Plurinational State of),BO,BOL,Americas,Americas
+70,Bosnia Herzegovina,BA,BIH,Europe,Europe
+72,Botswana,BW,BWA,Africa,Africa
+76,Brazil,BR,BRA,Americas,Americas
+84,Belize,BZ,BLZ,Americas,Americas
+86,Br. Indian Ocean Terr.,IO,IOT,Africa,Africa
+90,Solomon Isds,SB,SLB,Oceania,Oceania
+92,Br. Virgin Isds,VG,VGB,Americas,Americas
+96,Brunei Darussalam,BN,BRN,Asia,Asia
+100,Bulgaria,BG,BGR,Europe,Europe
+104,Myanmar,MM,MMR,Asia,Asia
+108,Burundi,BI,BDI,Africa,Africa
+112,Belarus,BY,BLR,Europe,Europe
+116,Cambodia,KH,KHM,Asia,Asia
+120,Cameroon,CM,CMR,Africa,Africa
+124,Canada,CA,CAN,Americas,Americas
+132,Cabo Verde,CV,CPV,Africa,Africa
+136,Cayman Isds,KY,CYM,Americas,Americas
+140,Central African Rep.,CF,CAF,Africa,Africa
+144,Sri Lanka,LK,LKA,Asia,Asia
+148,Chad,TD,TCD,Africa,Africa
+152,Chile,CL,CHL,Americas,Americas
+156,China,CN,CHN,Asia,Asia
+162,Christmas Isds,CX,CXR,Oceania,Oceania
+166,Cocos Isds,CC,CCK,Oceania,Oceania
+170,Colombia,CO,COL,Americas,Americas
+174,Comoros,KM,COM,Africa,Africa
+175,Mayotte (Overseas France),YT,MYT,Africa,Africa
+178,Congo,CG,COG,Africa,Africa
+180,Dem. Rep. of the Congo,CD,COD,Africa,Africa
+184,Cook Isds,CK,COK,Oceania,Oceania
+188,Costa Rica,CR,CRI,Americas,Americas
+191,Croatia,HR,HRV,Europe,Europe
+192,Cuba,CU,CUB,Americas,Americas
+196,Cyprus,CY,CYP,Asia,Asia
+200,Czechoslovakia (...1992),CS,CSK,Unknown,Unknown
+203,Czechia,CZ,CZE,Europe,Europe
+204,Benin,BJ,BEN,Africa,Africa
+208,Denmark,DK,DNK,Europe,Europe
+212,Dominica,DM,DMA,Americas,Americas
+214,Dominican Rep.,DO,DOM,Americas,Americas
+218,Ecuador,EC,ECU,Americas,Americas
+222,El Salvador,SV,SLV,Americas,Americas
+226,Equatorial Guinea,GQ,GNQ,Africa,Africa
+231,Ethiopia,ET,ETH,Africa,Africa
+232,Eritrea,ER,ERI,Africa,Africa
+233,Estonia,EE,EST,Europe,Europe
+238,Falkland Isds (Malvinas),FK,FLK,Americas,Americas
+242,Fiji,FJ,FJI,Oceania,Oceania
+246,Finland,FI,FIN,Europe,Europe
+251,France,FR,FRA,Europe,Europe
+258,French Polynesia,PF,PYF,Oceania,Oceania
+260,Fr. South Antarctic Terr.,TF,ATF,Africa,Africa
+262,Djibouti,DJ,DJI,Africa,Africa
+266,Gabon,GA,GAB,Africa,Africa
+268,Georgia,GE,GEO,Europe,Europe | Asia
+270,Gambia,GM,GMB,Africa,Africa
+275,State of Palestine,PS,PSE,Asia,Asia
+276,Germany,DE,DEU,Europe,Europe
+278,Dem. Rep. of Germany (...1990),DD,DDR,Unknown,Unknown
+280,Fed. Rep. of Germany (...1990),DE,DEU,Europe,Europe
+288,Ghana,GH,GHA,Africa,Africa
+292,Gibraltar,GI,GIB,Europe,Europe
+296,Kiribati,KI,KIR,Oceania,Oceania
+300,Greece,GR,GRC,Europe,Europe
+304,Greenland,GL,GRL,Americas,Americas
+308,Grenada,GD,GRD,Americas,Americas
+316,Guam,GU,GUM,Oceania,Oceania
+320,Guatemala,GT,GTM,Americas,Americas
+324,Guinea,GN,GIN,Africa,Africa
+328,Guyana,GY,GUY,Americas,Americas
+332,Haiti,HT,HTI,Americas,Americas
+340,Honduras,HN,HND,Americas,Americas
+344,"China, Hong Kong SAR",HK,HKG,Asia,Asia
+348,Hungary,HU,HUN,Europe,Europe
+352,Iceland,IS,ISL,Europe,Europe
+360,Indonesia,ID,IDN,Asia,Asia
+364,Iran,IR,IRN,Asia,Asia
+368,Iraq,IQ,IRQ,Asia,Asia
+372,Ireland,IE,IRL,Europe,Europe
+376,Israel,IL,ISR,Asia,Asia
+380,Italy,IT,ITA,Europe,Europe
+384,CÃ´te d'Ivoire,CI,CIV,Africa,Africa
+388,Jamaica,JM,JAM,Americas,Americas
+392,Japan,JP,JPN,Asia,Asia
+398,Kazakhstan,KZ,KAZ,Europe,Europe | Asia
+400,Jordan,JO,JOR,Asia,Asia
+404,Kenya,KE,KEN,Africa,Africa
+408,Dem. People's Rep. of Korea,KP,PRK,Asia,Asia
+410,Rep. of Korea,KR,KOR,Asia,Asia
+414,Kuwait,KW,KWT,Asia,Asia
+417,Kyrgyzstan,KG,KGZ,Asia,Asia
+418,Lao People's Dem. Rep.,LA,LAO,Asia,Asia
+422,Lebanon,LB,LBN,Asia,Asia
+426,Lesotho,LS,LSO,Africa,Africa
+428,Latvia,LV,LVA,Europe,Europe
+430,Liberia,LR,LBR,Africa,Africa
+434,Libya,LY,LBY,Africa,Africa
+440,Lithuania,LT,LTU,Europe,Europe
+442,Luxembourg,LU,LUX,Europe,Europe
+446,"China, Macao SAR",MO,MAC,Asia,Asia
+450,Madagascar,MG,MDG,Africa,Africa
+454,Malawi,MW,MWI,Africa,Africa
+458,Malaysia,MY,MYS,Asia,Asia
+462,Maldives,MV,MDV,Asia,Asia
+466,Mali,ML,MLI,Africa,Africa
+470,Malta,MT,MLT,Europe,Europe
+478,Mauritania,MR,MRT,Africa,Africa
+480,Mauritius,MU,MUS,Africa,Africa
+484,Mexico,MX,MEX,Americas,Americas
+490,"Other Asia, nes",,S19,Unknown,Unknown
+496,Mongolia,MN,MNG,Asia,Asia
+498,Rep. of Moldova,MD,MDA,Europe,Europe
+499,Montenegro,ME,MNE,Europe,Europe
+500,Montserrat,MS,MSR,Americas,Americas
+504,Morocco,MA,MAR,Africa,Africa
+508,Mozambique,MZ,MOZ,Africa,Africa
+512,Oman,OM,OMN,Asia,Asia
+516,Namibia,,NAM,Africa,Africa
+520,Nauru,NR,NRU,Oceania,Oceania
+524,Nepal,NP,NPL,Asia,Asia
+528,Netherlands,NL,NLD,Europe,Europe
+530,Netherlands Antilles (...2010),AN,ANT,Unknown,Unknown
+531,CuraÃ§ao,CW,CUW,Americas,Americas
+533,Aruba,AW,ABW,Americas,Americas
+534,Saint Maarten,SX,SXM,Americas,Americas
+535,Bonaire,BQ,BES,Americas,Americas
+540,New Caledonia,NC,NCL,Oceania,Oceania
+548,Vanuatu,VU,VUT,Oceania,Oceania
+554,New Zealand,NZ,NZL,Oceania,Oceania
+558,Nicaragua,NI,NIC,Americas,Americas
+562,Niger,NE,NER,Africa,Africa
+566,Nigeria,NG,NGA,Africa,Africa
+570,Niue,NU,NIU,Oceania,Oceania
+574,Norfolk Isds,NF,NFK,Oceania,Oceania
+579,Norway,NO,NOR,Europe,Europe
+580,N. Mariana Isds,MP,MNP,Oceania,Oceania
+583,FS Micronesia,FM,FSM,Oceania,Oceania
+584,Marshall Isds,MH,MHL,Oceania,Oceania
+585,Palau,PW,PLW,Oceania,Oceania
+586,Pakistan,PK,PAK,Asia,Asia
+591,Panama,PA,PAN,North America,North America | South America
+598,Papua New Guinea,PG,PNG,Oceania,Oceania
+600,Paraguay,PY,PRY,Americas,Americas
+604,Peru,PE,PER,Americas,Americas
+608,Philippines,PH,PHL,Asia,Asia
+612,Pitcairn,PN,PCN,Oceania,Oceania
+616,Poland,PL,POL,Europe,Europe
+620,Portugal,PT,PRT,Europe,Europe
+624,Guinea-Bissau,GW,GNB,Africa,Africa
+626,Timor-Leste,TL,TLS,Asia,Asia
+634,Qatar,QA,QAT,Asia,Asia
+642,Romania,RO,ROU,Europe,Europe
+643,Russian Federation,RU,RUS,Europe,Europe | Asia
+646,Rwanda,RW,RWA,Africa,Africa
+652,Saint BarthÃ©lemy,BL,BLM,Americas,Americas
+654,Saint Helena,SH,SHN,Africa,Africa
+659,Saint Kitts and Nevis,KN,KNA,Americas,Americas
+660,Anguilla,AI,AIA,Americas,Americas
+662,Saint Lucia,LC,LCA,Americas,Americas
+666,Saint Pierre and Miquelon,PM,SPM,Americas,Americas
+670,Saint Vincent and the Grenadines,VC,VCT,Americas,Americas
+674,San Marino,SM,SMR,Europe,Europe
+678,Sao Tome and Principe,ST,STP,Africa,Africa
+682,Saudi Arabia,SA,SAU,Asia,Asia
+686,Senegal,SN,SEN,Africa,Africa
+688,Serbia,RS,SRB,Europe,Europe
+690,Seychelles,SC,SYC,Africa,Africa
+694,Sierra Leone,SL,SLE,Africa,Africa
+697,"Europe EFTA, nes",,R20,Unknown,Unknown
+699,India,IN,IND,Asia,Asia
+702,Singapore,SG,SGP,Asia,Asia
+703,Slovakia,SK,SVK,Europe,Europe
+704,Viet Nam,VN,VNM,Asia,Asia
+705,Slovenia,SI,SVN,Europe,Europe
+706,Somalia,SO,SOM,Africa,Africa
+710,South Africa,ZA,ZAF,Africa,Africa
+711,Southern African Customs Union (...1999),,ZA1,Unknown,Unknown
+716,Zimbabwe,ZW,ZWE,Africa,Africa
+724,Spain,ES,ESP,Europe,Europe
+728,South Sudan,SS,SSD,Africa,Africa
+729,Sudan,SD,SDN,Africa,Africa
+736,Sudan (...2011),SD,SDN,Africa,Africa
+740,Suriname,SR,SUR,Americas,Americas
+748,Eswatini,SZ,SWZ,Africa,Africa
+752,Sweden,SE,SWE,Europe,Europe
+757,Switzerland,CH,CHE,Europe,Europe
+760,Syria,SY,SYR,Asia,Asia
+762,Tajikistan,TJ,TJK,Asia,Asia
+764,Thailand,TH,THA,Asia,Asia
+768,Togo,TG,TGO,Africa,Africa
+772,Tokelau,TK,TKL,Oceania,Oceania
+776,Tonga,TO,TON,Oceania,Oceania
+780,Trinidad and Tobago,TT,TTO,Americas,Americas
+784,United Arab Emirates,AE,ARE,Asia,Asia
+788,Tunisia,TN,TUN,Africa,Africa
+792,Turkiye,TR,TUR,Europe,Europe | Asia
+795,Turkmenistan,TM,TKM,Asia,Asia
+796,Turks and Caicos Isds,TC,TCA,Americas,Americas
+798,Tuvalu,TV,TUV,Oceania,Oceania
+800,Uganda,UG,UGA,Africa,Africa
+804,Ukraine,UA,UKR,Europe,Europe
+807,North Macedonia,MK,MKD,Europe,Europe
+810,USSR (...1990),SU,SUN,Unknown,Unknown
+818,Egypt,EG,EGY,Africa,Africa | Asia
+826,United Kingdom,GB,GBR,Europe,Europe
+834,United Rep. of Tanzania,TZ,TZA,Africa,Africa
+842,USA,US,USA,Americas,Americas
+849,US Misc. Pacific Isds,PU,PUS,Unknown,Unknown
+854,Burkina Faso,BF,BFA,Africa,Africa
+858,Uruguay,UY,URY,Americas,Americas
+860,Uzbekistan,UZ,UZB,Asia,Asia
+862,Venezuela,VE,VEN,Americas,Americas
+876,Wallis and Futuna Isds,WF,WLF,Oceania,Oceania
+882,Samoa,WS,WSM,Oceania,Oceania
+887,Yemen,YE,YEM,Asia,Asia
+891,Serbia and Montenegro (...2005),CS,SCG,Unknown,Unknown
+894,Zambia,ZM,ZMB,Africa,Africa

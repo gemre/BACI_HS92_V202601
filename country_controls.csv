@@ -1,0 +1,239 @@
+country_code,continent,income_group,subregion,wto_member,pta_bloc,gdp_size_bin,export_diversification_bin,resource_dependence_bin,political_regime_bin
+4,Asia,Low income,Southern Asia,YES,NONE,small_gdp,low_diversification,low_resource_dependence,authoritarian
+8,Europe,Upper middle income,Southeast Europe,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,hybrid
+12,Africa,Upper middle income,Northern Africa,OBSERVER,AU,large_gdp,low_diversification,high_resource_dependence,authoritarian
+16,Oceania,High income,Polynesia,NO,NONE,small_gdp,UNKNOWN,UNKNOWN,democratic
+20,Europe,High income,Southern Europe,OBSERVER,NONE,small_gdp,high_diversification,low_resource_dependence,democratic
+24,Africa,Lower middle income,Middle Africa,YES,AU,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+28,Americas,High income,Caribbean,YES,NONE,small_gdp,low_diversification,low_resource_dependence,democratic
+31,Europe,Upper middle income,Western Asia,OBSERVER,NONE,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+32,Americas,Upper middle income,South America,YES,MERCOSUR,large_gdp,low_diversification,low_resource_dependence,hybrid
+36,Oceania,High income,Australia and New Zealand,YES,NONE,large_gdp,low_diversification,medium_resource_dependence,democratic
+40,Europe,High income,Central Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+44,Americas,High income,Caribbean,OBSERVER,NONE,small_gdp,medium_diversification,low_resource_dependence,democratic
+48,Asia,High income,Western Asia,YES,GCC,medium_gdp,medium_diversification,low_resource_dependence,authoritarian
+50,Asia,Lower middle income,Southern Asia,YES,NONE,large_gdp,high_diversification,low_resource_dependence,authoritarian
+51,Europe,Upper middle income,Western Asia,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,hybrid
+52,Americas,High income,Caribbean,YES,NONE,small_gdp,medium_diversification,low_resource_dependence,democratic
+56,Europe,High income,Western Europe,YES,EU,large_gdp,high_diversification,medium_resource_dependence,democratic
+58,Europe,High income,Western Europe,YES,EU,large_gdp,high_diversification,medium_resource_dependence,democratic
+60,Americas,High income,North America,NO,NONE,small_gdp,high_diversification,low_resource_dependence,democratic
+64,Asia,Lower middle income,Southern Asia,OBSERVER,NONE,small_gdp,high_diversification,low_resource_dependence,hybrid
+68,Americas,Lower middle income,South America,YES,MERCOSUR,medium_gdp,low_diversification,medium_resource_dependence,hybrid
+70,Europe,Upper middle income,Southeast Europe,OBSERVER,NONE,medium_gdp,high_diversification,low_resource_dependence,hybrid
+72,Africa,Upper middle income,Southern Africa,YES,AU,medium_gdp,high_diversification,low_resource_dependence,hybrid
+76,Americas,Upper middle income,South America,YES,MERCOSUR|BRICS,large_gdp,low_diversification,medium_resource_dependence,hybrid
+84,Americas,Upper middle income,Central America,YES,NONE,small_gdp,low_diversification,low_resource_dependence,hybrid
+86,Africa,UNKNOWN,Eastern Africa,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+90,Oceania,Lower middle income,Melanesia,YES,NONE,small_gdp,low_diversification,low_resource_dependence,hybrid
+92,Americas,High income,Caribbean,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+96,Asia,High income,South-Eastern Asia,YES,ASEAN,small_gdp,low_diversification,high_resource_dependence,authoritarian
+100,Europe,High income,Southeast Europe,YES,EU,large_gdp,medium_diversification,low_resource_dependence,hybrid
+104,Asia,Lower middle income,South-Eastern Asia,YES,ASEAN,medium_gdp,medium_diversification,medium_resource_dependence,authoritarian
+108,Africa,Low income,Eastern Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,authoritarian
+112,Europe,Upper middle income,Eastern Europe,OBSERVER,NONE,medium_gdp,medium_diversification,medium_resource_dependence,authoritarian
+116,Asia,Lower middle income,South-Eastern Asia,YES,ASEAN,medium_gdp,high_diversification,low_resource_dependence,authoritarian
+120,Africa,Lower middle income,Middle Africa,YES,AU,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+124,Americas,High income,North America,YES,USMCA,large_gdp,medium_diversification,medium_resource_dependence,democratic
+132,Africa,Upper middle income,Western Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,democratic
+136,Americas,High income,Caribbean,NO,NONE,small_gdp,medium_diversification,high_resource_dependence,democratic
+140,Africa,Low income,Middle Africa,YES,AU,small_gdp,high_diversification,low_resource_dependence,authoritarian
+144,Asia,Lower middle income,Southern Asia,YES,NONE,medium_gdp,high_diversification,low_resource_dependence,hybrid
+148,Africa,Low income,Middle Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+152,Americas,High income,South America,YES,NONE,large_gdp,low_diversification,low_resource_dependence,democratic
+156,Asia,Upper middle income,Eastern Asia,YES,BRICS,large_gdp,high_diversification,low_resource_dependence,authoritarian
+162,Oceania,UNKNOWN,Australia and New Zealand,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+166,Oceania,UNKNOWN,Australia and New Zealand,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+170,Americas,Upper middle income,South America,YES,NONE,large_gdp,low_diversification,high_resource_dependence,hybrid
+174,Africa,Lower middle income,Eastern Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,authoritarian
+175,Africa,UNKNOWN,Eastern Africa,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+178,Africa,Lower middle income,Middle Africa,YES,AU,small_gdp,low_diversification,high_resource_dependence,authoritarian
+180,Africa,Low income,Middle Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+184,Oceania,UNKNOWN,Polynesia,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+188,Americas,High income,Central America,YES,NONE,medium_gdp,high_diversification,low_resource_dependence,democratic
+191,Europe,High income,Southeast Europe,YES,EU,medium_gdp,high_diversification,medium_resource_dependence,hybrid
+192,Americas,Upper middle income,Caribbean,YES,NONE,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+196,Asia,High income,Southern Europe,YES,EU,medium_gdp,low_diversification,high_resource_dependence,democratic
+200,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+203,Europe,High income,Central Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+204,Africa,Lower middle income,Western Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,hybrid
+208,Europe,High income,Northern Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+212,Americas,Upper middle income,Caribbean,YES,NONE,small_gdp,high_diversification,low_resource_dependence,democratic
+214,Americas,Upper middle income,Caribbean,YES,NONE,large_gdp,high_diversification,low_resource_dependence,hybrid
+218,Americas,Upper middle income,South America,YES,NONE,large_gdp,low_diversification,medium_resource_dependence,hybrid
+222,Americas,Upper middle income,Central America,YES,NONE,medium_gdp,high_diversification,low_resource_dependence,hybrid
+226,Africa,Upper middle income,Middle Africa,OBSERVER,AU,small_gdp,low_diversification,low_resource_dependence,authoritarian
+231,Africa,Not classified,Eastern Africa,OBSERVER,AU,large_gdp,low_diversification,low_resource_dependence,authoritarian
+232,Africa,Low income,Eastern Africa,NO,AU,small_gdp,medium_diversification,low_resource_dependence,authoritarian
+233,Europe,High income,Northern Europe,YES,EU,medium_gdp,high_diversification,low_resource_dependence,democratic
+238,Americas,UNKNOWN,South America,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+242,Oceania,Upper middle income,Melanesia,YES,NONE,small_gdp,low_diversification,low_resource_dependence,hybrid
+246,Europe,High income,Northern Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+251,Europe,High income,Western Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+258,Oceania,High income,Polynesia,NO,NONE,small_gdp,medium_diversification,low_resource_dependence,UNKNOWN
+260,Africa,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+262,Africa,Lower middle income,Eastern Africa,YES,AU,small_gdp,high_diversification,low_resource_dependence,authoritarian
+266,Africa,Upper middle income,Middle Africa,YES,AU,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+268,Europe,Upper middle income,Western Asia,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,hybrid
+270,Africa,Low income,Western Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,hybrid
+275,Asia,Lower middle income,Western Asia,NO,NONE,small_gdp,high_diversification,low_resource_dependence,authoritarian
+276,Europe,High income,Western Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+278,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+280,Europe,High income,Western Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+288,Africa,Lower middle income,Western Africa,YES,AU,medium_gdp,low_diversification,medium_resource_dependence,hybrid
+292,Europe,High income,Southern Europe,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+296,Oceania,Lower middle income,Micronesia,NO,NONE,small_gdp,low_diversification,low_resource_dependence,democratic
+300,Europe,High income,Southern Europe,YES,EU,large_gdp,medium_diversification,medium_resource_dependence,democratic
+304,Americas,High income,North America,NO,NONE,small_gdp,low_diversification,low_resource_dependence,democratic
+308,Americas,Upper middle income,Caribbean,YES,NONE,small_gdp,medium_diversification,low_resource_dependence,democratic
+316,Oceania,High income,Micronesia,NO,NONE,small_gdp,UNKNOWN,UNKNOWN,democratic
+320,Americas,Upper middle income,Central America,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,hybrid
+324,Africa,Lower middle income,Western Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+328,Americas,High income,South America,YES,NONE,medium_gdp,low_diversification,high_resource_dependence,hybrid
+332,Americas,Lower middle income,Caribbean,YES,NONE,medium_gdp,high_diversification,low_resource_dependence,authoritarian
+340,Americas,Lower middle income,Central America,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,hybrid
+344,Asia,High income,Eastern Asia,YES,NONE,large_gdp,high_diversification,low_resource_dependence,hybrid
+348,Europe,High income,Central Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,hybrid
+352,Europe,High income,Northern Europe,YES,NONE,medium_gdp,low_diversification,low_resource_dependence,democratic
+360,Asia,Upper middle income,South-Eastern Asia,YES,ASEAN,large_gdp,medium_diversification,medium_resource_dependence,hybrid
+364,Asia,Upper middle income,Southern Asia,OBSERVER,NONE,large_gdp,medium_diversification,high_resource_dependence,authoritarian
+368,Asia,Upper middle income,Western Asia,OBSERVER,NONE,large_gdp,low_diversification,high_resource_dependence,authoritarian
+372,Europe,High income,Northern Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+376,Asia,High income,Western Asia,YES,NONE,large_gdp,high_diversification,low_resource_dependence,democratic
+380,Europe,High income,Southern Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+384,Africa,Lower middle income,Western Africa,YES,AU,medium_gdp,low_diversification,medium_resource_dependence,hybrid
+388,Americas,Upper middle income,Caribbean,YES,NONE,medium_gdp,low_diversification,medium_resource_dependence,hybrid
+392,Asia,High income,Eastern Asia,YES,NONE,large_gdp,high_diversification,low_resource_dependence,democratic
+398,Europe,Upper middle income,Central Asia,YES,NONE,large_gdp,low_diversification,high_resource_dependence,authoritarian
+400,Asia,Lower middle income,Western Asia,YES,NONE,medium_gdp,high_diversification,low_resource_dependence,authoritarian
+404,Africa,Lower middle income,Eastern Africa,YES,AU,large_gdp,medium_diversification,low_resource_dependence,hybrid
+408,Asia,Low income,Eastern Asia,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,authoritarian
+410,Asia,High income,Eastern Asia,YES,NONE,large_gdp,high_diversification,low_resource_dependence,democratic
+414,Asia,High income,Western Asia,YES,GCC,large_gdp,low_diversification,high_resource_dependence,authoritarian
+417,Asia,Lower middle income,Central Asia,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,authoritarian
+418,Asia,Lower middle income,South-Eastern Asia,YES,ASEAN,small_gdp,medium_diversification,low_resource_dependence,authoritarian
+422,Asia,Lower middle income,Western Asia,OBSERVER,NONE,medium_gdp,high_diversification,low_resource_dependence,authoritarian
+426,Africa,Lower middle income,Southern Africa,YES,AU,small_gdp,high_diversification,low_resource_dependence,hybrid
+428,Europe,High income,Northern Europe,YES,EU,medium_gdp,high_diversification,low_resource_dependence,democratic
+430,Africa,Low income,Western Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,hybrid
+434,Africa,Upper middle income,Northern Africa,OBSERVER,AU,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+440,Europe,High income,Northern Europe,YES,EU,medium_gdp,high_diversification,medium_resource_dependence,democratic
+442,Europe,High income,Western Europe,YES,EU,medium_gdp,high_diversification,low_resource_dependence,democratic
+446,Asia,High income,Eastern Asia,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,hybrid
+450,Africa,Low income,Eastern Africa,YES,AU,small_gdp,medium_diversification,low_resource_dependence,hybrid
+454,Africa,Low income,Eastern Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,hybrid
+458,Asia,Upper middle income,South-Eastern Asia,YES,ASEAN,large_gdp,high_diversification,medium_resource_dependence,hybrid
+462,Asia,Upper middle income,Southern Asia,YES,NONE,small_gdp,low_diversification,low_resource_dependence,hybrid
+466,Africa,Low income,Western Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+470,Europe,High income,Southern Europe,YES,EU,medium_gdp,high_diversification,medium_resource_dependence,democratic
+478,Africa,Lower middle income,Western Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,authoritarian
+480,Africa,Upper middle income,Eastern Africa,YES,AU,small_gdp,medium_diversification,low_resource_dependence,democratic
+484,Americas,Upper middle income,North America,YES,USMCA,large_gdp,high_diversification,low_resource_dependence,hybrid
+490,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+496,Asia,Upper middle income,Eastern Asia,YES,NONE,medium_gdp,low_diversification,high_resource_dependence,hybrid
+498,Europe,Upper middle income,Eastern Europe,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,hybrid
+499,Europe,Upper middle income,Southeast Europe,YES,NONE,small_gdp,medium_diversification,medium_resource_dependence,hybrid
+500,Americas,UNKNOWN,Caribbean,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+504,Africa,Lower middle income,Northern Africa,YES,AU,large_gdp,high_diversification,low_resource_dependence,hybrid
+508,Africa,Low income,Eastern Africa,YES,AU,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+512,Asia,High income,Western Asia,YES,GCC,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+516,Africa,UNKNOWN,UNKNOWN,UNKNOWN,AU,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+520,Oceania,High income,Micronesia,NO,NONE,small_gdp,UNKNOWN,UNKNOWN,democratic
+524,Asia,Lower middle income,Southern Asia,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,hybrid
+528,Europe,High income,Western Europe,OBSERVER,EU,large_gdp,high_diversification,medium_resource_dependence,democratic
+530,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+531,Americas,High income,Caribbean,UNKNOWN,NONE,small_gdp,UNKNOWN,UNKNOWN,UNKNOWN
+533,Americas,High income,Caribbean,NO,NONE,small_gdp,low_diversification,low_resource_dependence,democratic
+534,Americas,High income,Caribbean,UNKNOWN,NONE,small_gdp,UNKNOWN,UNKNOWN,UNKNOWN
+535,Americas,UNKNOWN,Caribbean,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+540,Oceania,High income,Melanesia,NO,NONE,small_gdp,high_diversification,low_resource_dependence,UNKNOWN
+548,Oceania,Lower middle income,Melanesia,YES,NONE,small_gdp,low_diversification,low_resource_dependence,democratic
+554,Oceania,High income,Australia and New Zealand,YES,NONE,large_gdp,low_diversification,low_resource_dependence,democratic
+558,Americas,Lower middle income,Central America,YES,NONE,medium_gdp,medium_diversification,low_resource_dependence,authoritarian
+562,Africa,Low income,Western Africa,NO,AU,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+566,Africa,Lower middle income,Western Africa,YES,AU,large_gdp,low_diversification,high_resource_dependence,authoritarian
+570,Oceania,UNKNOWN,Polynesia,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+574,Oceania,UNKNOWN,Australia and New Zealand,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+579,Europe,High income,Northern Europe,YES,NONE,large_gdp,low_diversification,high_resource_dependence,democratic
+580,Oceania,High income,Micronesia,NO,NONE,small_gdp,UNKNOWN,UNKNOWN,UNKNOWN
+583,Oceania,Lower middle income,Micronesia,NO,NONE,small_gdp,low_diversification,UNKNOWN,democratic
+584,Oceania,Upper middle income,Micronesia,NO,NONE,small_gdp,UNKNOWN,UNKNOWN,democratic
+585,Oceania,High income,Micronesia,NO,NONE,small_gdp,low_diversification,low_resource_dependence,democratic
+586,Asia,Lower middle income,Southern Asia,YES,NONE,large_gdp,high_diversification,low_resource_dependence,authoritarian
+591,North America,High income,Central America,YES,NONE,medium_gdp,low_diversification,low_resource_dependence,hybrid
+598,Oceania,Lower middle income,Melanesia,YES,NONE,medium_gdp,low_diversification,high_resource_dependence,hybrid
+600,Americas,Upper middle income,South America,YES,MERCOSUR,medium_gdp,low_diversification,medium_resource_dependence,hybrid
+604,Americas,Upper middle income,South America,YES,NONE,large_gdp,low_diversification,low_resource_dependence,hybrid
+608,Asia,Lower middle income,South-Eastern Asia,YES,ASEAN,large_gdp,high_diversification,low_resource_dependence,hybrid
+612,Oceania,UNKNOWN,Polynesia,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+616,Europe,High income,Central Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+620,Europe,High income,Southern Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+624,Africa,Low income,Western Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,hybrid
+626,Asia,Lower middle income,South-Eastern Asia,YES,NONE,small_gdp,low_diversification,high_resource_dependence,hybrid
+634,Asia,High income,Western Asia,YES,GCC,large_gdp,low_diversification,high_resource_dependence,authoritarian
+642,Europe,High income,Southeast Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,hybrid
+643,Europe,High income,Eastern Europe,YES,BRICS,large_gdp,low_diversification,high_resource_dependence,authoritarian
+646,Africa,Low income,Eastern Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,authoritarian
+652,Americas,UNKNOWN,Caribbean,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+654,Africa,UNKNOWN,Western Africa,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+659,Americas,High income,Caribbean,YES,NONE,small_gdp,high_diversification,low_resource_dependence,democratic
+660,Americas,UNKNOWN,Caribbean,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+662,Americas,Upper middle income,Caribbean,YES,NONE,small_gdp,medium_diversification,low_resource_dependence,democratic
+666,Americas,UNKNOWN,North America,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+670,Americas,Upper middle income,Caribbean,YES,NONE,small_gdp,medium_diversification,low_resource_dependence,democratic
+674,Europe,High income,Southern Europe,NO,NONE,small_gdp,UNKNOWN,UNKNOWN,democratic
+678,Africa,Lower middle income,Middle Africa,OBSERVER,AU,small_gdp,low_diversification,low_resource_dependence,hybrid
+682,Asia,High income,Western Asia,YES,GCC,large_gdp,low_diversification,high_resource_dependence,authoritarian
+686,Africa,Lower middle income,Western Africa,YES,AU,medium_gdp,low_diversification,medium_resource_dependence,hybrid
+688,Europe,Upper middle income,Southeast Europe,OBSERVER,NONE,medium_gdp,high_diversification,low_resource_dependence,hybrid
+690,Africa,High income,Eastern Africa,YES,AU,small_gdp,low_diversification,low_resource_dependence,hybrid
+694,Africa,Low income,Western Africa,YES,AU,small_gdp,medium_diversification,low_resource_dependence,hybrid
+697,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+699,Asia,Lower middle income,Southern Asia,YES,BRICS,large_gdp,high_diversification,medium_resource_dependence,hybrid
+702,Asia,High income,South-Eastern Asia,YES,ASEAN,large_gdp,high_diversification,medium_resource_dependence,hybrid
+703,Europe,High income,Central Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+704,Asia,Lower middle income,South-Eastern Asia,YES,ASEAN,large_gdp,high_diversification,low_resource_dependence,authoritarian
+705,Europe,High income,Central Europe,YES,EU,medium_gdp,high_diversification,low_resource_dependence,democratic
+706,Africa,Low income,Eastern Africa,OBSERVER,AU,small_gdp,low_diversification,low_resource_dependence,authoritarian
+710,Africa,Upper middle income,Southern Africa,YES,BRICS|AU,large_gdp,medium_diversification,low_resource_dependence,democratic
+711,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+716,Africa,Lower middle income,Southern Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+724,Europe,High income,Southern Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+728,Africa,Low income,Middle Africa,OBSERVER,AU,small_gdp,UNKNOWN,UNKNOWN,authoritarian
+729,Africa,Low income,Northern Africa,OBSERVER,AU,medium_gdp,low_diversification,medium_resource_dependence,authoritarian
+736,Africa,Low income,Northern Africa,OBSERVER,AU,medium_gdp,low_diversification,medium_resource_dependence,authoritarian
+740,Americas,Upper middle income,South America,YES,NONE,small_gdp,low_diversification,low_resource_dependence,hybrid
+748,Africa,Lower middle income,Southern Africa,YES,AU,small_gdp,high_diversification,low_resource_dependence,authoritarian
+752,Europe,High income,Northern Europe,YES,EU,large_gdp,high_diversification,low_resource_dependence,democratic
+757,Europe,High income,Western Europe,YES,NONE,large_gdp,high_diversification,low_resource_dependence,democratic
+760,Asia,Low income,Western Asia,OBSERVER,NONE,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+762,Asia,Lower middle income,Central Asia,YES,NONE,small_gdp,low_diversification,low_resource_dependence,authoritarian
+764,Asia,Upper middle income,South-Eastern Asia,YES,ASEAN,large_gdp,high_diversification,low_resource_dependence,hybrid
+768,Africa,Low income,Western Africa,YES,AU,small_gdp,medium_diversification,low_resource_dependence,authoritarian
+772,Oceania,UNKNOWN,Polynesia,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+776,Oceania,Upper middle income,Polynesia,YES,NONE,small_gdp,high_diversification,low_resource_dependence,democratic
+780,Americas,High income,Caribbean,YES,NONE,medium_gdp,high_diversification,medium_resource_dependence,democratic
+784,Asia,High income,Western Asia,YES,GCC,large_gdp,low_diversification,high_resource_dependence,authoritarian
+788,Africa,Lower middle income,Northern Africa,YES,AU,medium_gdp,high_diversification,low_resource_dependence,hybrid
+792,Europe,Upper middle income,Western Asia,YES,NONE,large_gdp,high_diversification,low_resource_dependence,authoritarian
+795,Asia,Upper middle income,Central Asia,OBSERVER,NONE,medium_gdp,low_diversification,high_resource_dependence,authoritarian
+796,Americas,High income,Caribbean,NO,NONE,small_gdp,high_diversification,low_resource_dependence,UNKNOWN
+798,Oceania,Upper middle income,Polynesia,NO,NONE,small_gdp,medium_diversification,low_resource_dependence,democratic
+800,Africa,Low income,Eastern Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+804,Europe,Upper middle income,Eastern Europe,YES,NONE,large_gdp,medium_diversification,low_resource_dependence,hybrid
+807,Europe,Upper middle income,Southeast Europe,YES,NONE,small_gdp,high_diversification,low_resource_dependence,hybrid
+810,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+818,Africa,Lower middle income,Northern Africa,YES,AU,large_gdp,medium_diversification,medium_resource_dependence,authoritarian
+826,Europe,High income,Northern Europe,YES,NONE,large_gdp,high_diversification,low_resource_dependence,democratic
+834,Africa,Lower middle income,Eastern Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+842,Americas,High income,North America,YES,USMCA,large_gdp,high_diversification,medium_resource_dependence,democratic
+849,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+854,Africa,Low income,Western Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+858,Americas,High income,South America,YES,MERCOSUR,medium_gdp,low_diversification,low_resource_dependence,democratic
+860,Asia,Lower middle income,Central Asia,OBSERVER,NONE,large_gdp,medium_diversification,low_resource_dependence,authoritarian
+862,Americas,Not classified,South America,YES,NONE,large_gdp,low_diversification,high_resource_dependence,authoritarian
+876,Oceania,UNKNOWN,Polynesia,NO,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+882,Oceania,Upper middle income,Polynesia,YES,NONE,small_gdp,medium_diversification,medium_resource_dependence,democratic
+887,Asia,Low income,Western Asia,YES,NONE,medium_gdp,low_diversification,low_resource_dependence,authoritarian
+891,Unknown,UNKNOWN,UNKNOWN,UNKNOWN,NONE,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
+894,Africa,Lower middle income,Eastern Africa,YES,AU,medium_gdp,low_diversification,low_resource_dependence,hybrid
